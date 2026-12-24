@@ -3,37 +3,36 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#1c0d09" />
+    <meta name="theme-color" content="#0c1016" />
     <link
       rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231c0d09'/%3E%3Cpath d='M16 5.5l4.2 10.5L16 26.5 11.8 16z' fill='%23eab049'/%3E%3C/svg%3E"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230c1016'/%3E%3Cpath d='M16 5.5l4.2 10.5L16 26.5 11.8 16z' fill='%23d4a853'/%3E%3C/svg%3E"
     />
     <meta
       name="description"
-      content="初一数学闯关游戏 · 代数、几何图形初步、三视图与可交互几何演示"
+      content="KARDS 战区数理棋盘 v4.0 · 初一数学纯 3D 沉浸策略闯关、Boss 回合意图博弈与交互几何演示"
     />
-    <title>星象秘典 · 数学闯关棋盘</title>
+    <title>战区数理棋盘 · 初一数学 3D 策略闯关</title>
     <style>
-      html, body { height: 100%; margin: 0; background: #1c0d09; }
+      html, body { height: 100%; margin: 0; background: #0c1016; color: #f1f5f9; }
       .boot-shell {
         display: flex; min-height: 100vh; flex-direction: column;
-        align-items: center; justify-content: center; gap: 12px;
-        color: #fffcd3; font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+        align-items: center; justify-content: center; gap: 14px;
+        color: #f1f5f9; font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
         background:
-          radial-gradient(900px 560px at 50% 42%, rgba(234, 176, 73, 0.16), transparent 68%),
-          #1c0d09;
+          radial-gradient(760px 460px at 50% 42%, rgba(212, 168, 83, 0.12), transparent 68%),
+          #0c1016;
       }
       .boot-diamond {
-        width: 24px; height: 24px; transform: rotate(45deg); border-radius: 5px;
-        background: linear-gradient(135deg, #eab049, #8c3321);
-        box-shadow: 0 0 26px rgba(234, 176, 73, 0.5);
+        width: 22px; height: 22px; transform: rotate(45deg); border-radius: 4px;
+        background: linear-gradient(135deg, #e5be6e, #9c742c);
+        box-shadow: 0 0 24px rgba(212, 168, 83, 0.4);
         animation: bootPulse 1.8s ease-in-out infinite;
       }
       .boot-title {
-        font-family: "STXingkai", "华文行楷", "Kaiti SC", "KaiTi", cursive;
-        font-size: 30px; font-weight: 400; letter-spacing: 0.12em; color: #fffcd3;
+        font-size: 24px; font-weight: 700; letter-spacing: 0.14em; color: #f8fafc;
       }
-      .boot-note { font-size: 12px; letter-spacing: 0.12em; color: #e2af6e; opacity: 0.75; }
+      .boot-note { font-size: 12px; letter-spacing: 0.1em; color: #94a3b8; }
       @keyframes bootPulse {
         0%, 100% { opacity: 0.65; transform: rotate(45deg) scale(0.94); }
         50% { opacity: 1; transform: rotate(45deg) scale(1.06); }
@@ -42,16 +41,16 @@
         .boot-diamond { animation: none; }
       }
     </style>
-    <script type="module" crossorigin src="/astral-calm-site/assets/index-Bgv2SsfK.js"></script>
-    <link rel="stylesheet" crossorigin href="/astral-calm-site/assets/index-CaYw45sJ.css">
+    <script type="module" crossorigin src="/astral-calm-site/assets/index-BYDjv-kY.js"></script>
+    <link rel="stylesheet" crossorigin href="/astral-calm-site/assets/index-BRpDNYIp.css">
   </head>
   <body>
     <div id="root">
       <div class="boot-shell" aria-hidden="true">
         <span class="boot-diamond"></span>
-        <span class="boot-title">星象秘典</span>
-        <span class="boot-note">正在点亮星盘与几何图鉴…</span>
+        <span class="boot-title">战区数理指挥部</span>
+        <span class="boot-note">正在装载 3D 沙盘与题库…</span>
       </div>
-    </div>
+    </div>
   </body>
 </html>
